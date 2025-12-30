@@ -1,0 +1,17 @@
+class apb_tx extends uvm_sequence_item;
+	logic write;
+	logic [DATA_WIDTH_1:0]wdata;
+	logic[ADDR_WIDTH-1:0]addr;
+	logic sel,enable;
+	logic [STRB_WIDTH-1:0]strb;
+	logic [2:0]prot;
+	logic ready;
+	logic slverr;
+	logic [DATA_WIDTH_1:0]rdata;
+
+
+	`uvm_object_utils_begin(apb_tx)
+ `uvm_object_utils_end
+ 
+
+endclass
